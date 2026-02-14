@@ -6,5 +6,6 @@ C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Debug\netstanda
 C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Debug\netstandard2.0\Core.AssemblyInfoInputs.cache
 C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Debug\netstandard2.0\Core.AssemblyInfo.cs
 C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Debug\netstandard2.0\Core.csproj.CoreCompileInputs.cache
+C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Debug\netstandard2.0\Core.sourcelink.json
 C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Debug\netstandard2.0\Core.dll
 C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Debug\netstandard2.0\Core.pdb
