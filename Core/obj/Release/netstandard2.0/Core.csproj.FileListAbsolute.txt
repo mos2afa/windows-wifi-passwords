@@ -8,3 +8,4 @@ C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Release\netstan
 C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Release\netstandard2.0\Core.csproj.CoreCompileInputs.cache
 C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Release\netstandard2.0\Core.dll
 C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Release\netstandard2.0\Core.pdb
+C:\Users\aaasa\source\repos\Get Saved Network Passwords\Core\obj\Release\netstandard2.0\Core.sourcelink.json
