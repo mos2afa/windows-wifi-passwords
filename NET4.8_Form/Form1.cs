@@ -3,6 +3,7 @@ using System;
 using System.Windows.Forms;
 using System.Drawing;
 using System.Collections.Generic;
+using System.Diagnostics;
 
 namespace NET4_8__Form
 {
@@ -112,6 +113,15 @@ namespace NET4_8__Form
             e.Cancel = columnIndex != 0 && columnIndex != 1;
 
             qRToolStripMenuItem.Visible = !(columnIndex == 1);
+        }
+
+        private void llbDevelopedBy_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = "https://github.com/mos2afa",
+                UseShellExecute = true
+            });
         }
     }
 }

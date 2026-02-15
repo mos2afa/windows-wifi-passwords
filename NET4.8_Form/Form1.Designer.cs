@@ -40,6 +40,8 @@ namespace NET4_8__Form
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.button1 = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.llbDevelopedBy = new System.Windows.Forms.LinkLabel();
+            this.label1 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvNetworkProfiles)).BeginInit();
             this.contextMenuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -55,7 +57,7 @@ namespace NET4_8__Form
             this.dgvNetworkProfiles.ClipboardCopyMode = System.Windows.Forms.DataGridViewClipboardCopyMode.Disable;
             this.dgvNetworkProfiles.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvNetworkProfiles.ContextMenuStrip = this.contextMenuStrip1;
-            this.dgvNetworkProfiles.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvNetworkProfiles.Dock = System.Windows.Forms.DockStyle.Top;
             this.dgvNetworkProfiles.GridColor = System.Drawing.Color.White;
             this.dgvNetworkProfiles.Location = new System.Drawing.Point(0, 0);
             this.dgvNetworkProfiles.Name = "dgvNetworkProfiles";
@@ -74,21 +76,18 @@ namespace NET4_8__Form
             this.qRToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
             this.contextMenuStrip1.Size = new System.Drawing.Size(144, 76);
-            this.contextMenuStrip1.Opening += contextMenuStrip1_Opening;
             // 
             // copyToolStripMenuItem
             // 
             this.copyToolStripMenuItem.Name = "copyToolStripMenuItem";
             this.copyToolStripMenuItem.Size = new System.Drawing.Size(143, 36);
             this.copyToolStripMenuItem.Text = "Copy";
-            this.copyToolStripMenuItem.Click += copyToolStripMenuItem_Click;
             // 
             // qRToolStripMenuItem
             // 
             this.qRToolStripMenuItem.Name = "qRToolStripMenuItem";
             this.qRToolStripMenuItem.Size = new System.Drawing.Size(143, 36);
             this.qRToolStripMenuItem.Text = "QR";
-            this.qRToolStripMenuItem.Click += qRToolStripMenuItem_Click;
             // 
             // pictureBox1
             // 
@@ -102,7 +101,6 @@ namespace NET4_8__Form
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 1;
             this.pictureBox1.TabStop = false;
-            this.pictureBox1.VisibleChanged += pictureBox1_VisibleChanged;
             // 
             // button1
             // 
@@ -118,7 +116,6 @@ namespace NET4_8__Form
             this.button1.TabIndex = 2;
             this.button1.Text = "X";
             this.button1.UseVisualStyleBackColor = false;
-            this.button1.Click += button1_Click;
             // 
             // panel1
             // 
@@ -131,13 +128,44 @@ namespace NET4_8__Form
             this.panel1.TabIndex = 3;
             this.panel1.Visible = false;
             // 
+            // llbDevelopedBy
+            // 
+            this.llbDevelopedBy.Anchor = System.Windows.Forms.AnchorStyles.Right;
+            this.llbDevelopedBy.AutoSize = true;
+            this.llbDevelopedBy.BackColor = System.Drawing.Color.Black;
+            this.llbDevelopedBy.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.llbDevelopedBy.ForeColor = System.Drawing.Color.White;
+            this.llbDevelopedBy.LinkArea = new System.Windows.Forms.LinkArea(13, 7);
+            this.llbDevelopedBy.Location = new System.Drawing.Point(256, 540);
+            this.llbDevelopedBy.Name = "llbDevelopedBy";
+            this.llbDevelopedBy.Size = new System.Drawing.Size(250, 32);
+            this.llbDevelopedBy.TabIndex = 4;
+            this.llbDevelopedBy.TabStop = true;
+            this.llbDevelopedBy.Text = "Developed by mos2afa";
+            this.llbDevelopedBy.UseCompatibleTextRendering = true;
+            this.llbDevelopedBy.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.llbDevelopedBy_LinkClicked);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Black;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
+            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Location = new System.Drawing.Point(12, 540);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(238, 29);
+            this.label1.TabIndex = 5;
+            this.label1.Text = "Network profiles v2.0";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
             this.BackColor = System.Drawing.Color.Black;
-            this.ClientSize = new System.Drawing.Size(581, 534);
+            this.ClientSize = new System.Drawing.Size(581, 578);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.llbDevelopedBy);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.dgvNetworkProfiles);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D;
@@ -153,6 +181,7 @@ namespace NET4_8__Form
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -165,6 +194,8 @@ namespace NET4_8__Form
         private ContextMenuStrip contextMenuStrip1;
         private ToolStripMenuItem copyToolStripMenuItem;
         private ToolStripMenuItem qRToolStripMenuItem;
+        private LinkLabel llbDevelopedBy;
+        private Label label1;
     }
 }
 
